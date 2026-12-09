@@ -46,14 +46,11 @@ Página de planos de hospedagem, feita com HTML e CSS.
 
 <div align="center">
 
-![Estatísticas do Adrian](https://github-readme-stats.vercel.app/api?username=AdrianGPB&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 ![Sequência de contribuições](https://github-readme-streak-stats.herokuapp.com/?user=AdrianGPB&theme=tokyonight&hide_border=true)
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=AdrianGPB&layout=compact&theme=tokyonight&hide_border=true)
-
-![Gráfico de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=AdrianGPB&theme=tokyo-night&hide_border=true&area=true)
-
 </div>
+
+**Linguagens mais usadas:** HTML, CSS e JavaScript
 
 ---
 
