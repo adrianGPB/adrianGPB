@@ -109,16 +109,6 @@ Página de planos de hospedagem, feita com HTML e CSS.
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Troféus do GitHub](https://github-profile-trophy.vercel.app/?username=AdrianGPB&theme=tokyonight&no-frame=true&column=4&margin-w=10)
-
-</div>
-
----
-
 <div align="center">
 
 <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="250" alt="Código animado" />
